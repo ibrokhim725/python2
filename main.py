@@ -1,0 +1,7 @@
+print("Ibrohim")
+print(12+67)
+print(" salom"," assalom"," ibrohim", sep="%&*")
+print("mani ismim ibrohim", end=" ")
+print("man marsda o\'qiyman")
+print("Man 6 d sinfda o\'qiyman",  "boholarim yaxshi" ,end="man 6 maktabda o\'qiyman", sep="--^")
+print("Mani sinfdoshlarim kop")
